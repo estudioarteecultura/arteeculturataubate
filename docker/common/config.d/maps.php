@@ -2,11 +2,11 @@
 
 return [
     'maps.center'  => [
-        -14.2400732, //latitude
-        -53.1805018 // longitude
+        -23.0267, //latitude
+        -45.5583 // longitude
     ],
     
-    'maps.zoom.default'     => 5,
+    'maps.zoom.default'     => 13,
     'maps.zoom.approximate' => 14,
     'maps.zoom.precise'     => 16,
     'maps.zoom.max'         => 18,

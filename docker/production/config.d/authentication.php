@@ -37,4 +37,17 @@ return [
 
         ]
     ),
+
+    // 1. Identidade do Site
+    'app.siteName' => 'Arte e Cultura Taubaté',
+    'app.siteDescription' => 'Plataforma de Mapeamento Cultural de Taubaté',
+
+    // 2. Centralizar o Mapa em Taubaté (Coordenadas do centro da cidade)
+    'maps.center' => [-23.0267, -45.5583], // Latitude e Longitude de Taubaté
+    'maps.zoom.default' => 13, // Zoom inicial (13 é bom para ver as ruas)
+
+    // 3. Configurações de Segurança (Essencial para produção)
+    'doctrine.isDev' => false,
+    'slim.debug' => false,
+
 ];
